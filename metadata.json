@@ -1,0 +1,8 @@
+{
+  "name": "Meterline – LLM Cost Optimizer",
+  "description": "Analyse LLM workloads, model downgrades, prompt caching, batch discounts, and intelligent routing with deterministic pricing math.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
